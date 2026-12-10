@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-insert-content",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "description": "Insert content stage for JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
@@ -24,8 +24,8 @@
     "access": "public"
   },
   "dependencies": {
-    "json-traversal-core": "1.2.1",
-    "astring": "^1.9.0"
+    "astring": "^1.9.0",
+    "json-traversal-core": "1.2.1"
   },
   "license": "MIT",
   "author": "KeshavSoft",
@@ -36,5 +36,9 @@
   "bugs": {
     "url": "https://github.com/keshavsoft/json-api-builder-insert-content/issues"
   },
-  "homepage": "https://keshavsoft.github.io/json-api-builder-insert-content/"
+  "homepage": "https://keshavsoft.github.io/json-api-builder-insert-content/",
+  "devDependencies": {
+    "json-api-builder-create-files": "^1.2.1",
+    "json-api-builder-create-folders": "^1.2.1"
+  }
 }
