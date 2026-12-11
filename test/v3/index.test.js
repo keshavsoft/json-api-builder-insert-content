@@ -7,9 +7,10 @@ import createFolders from "json-api-builder-create-folders";
 import createFiles from "json-api-builder-create-files";
 
 const clientRoot = path.dirname(fileURLToPath(import.meta.url));
+
 const outputRoot = path.join(clientRoot, "output");
 const treePath = path.join(clientRoot, "input", "source-of-truth", "tree.json");
-const templatePath = path.join(clientRoot, "input", "source-of-truth");
+const templatePath = path.join(clientRoot, "input", "source-of-truth", "templates");
 
 const tree = JSON.parse(fs.readFileSync(treePath, "utf8"));
 

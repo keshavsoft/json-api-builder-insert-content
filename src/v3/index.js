@@ -11,8 +11,6 @@ function targetPath(outputRoot, key, parentPath) {
 function insertContent({ tree, outputRoot, templatePath }) {
     startFunc(tree, (key, value, parentPath) => {
         if (typeof value === "string") {
-            console.log(" : ", value);
-
             const definitionPath = path.resolve(templatePath, value);
             if (!fs.existsSync(definitionPath)) {
                 throw new Error(`AST definition not found: ${definitionPath}`);

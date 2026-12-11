@@ -4,7 +4,7 @@
     "v1": {
       "routes.js": "routes.estree.json",
       "clinics": {
-        "routes.js": "routes.estree.json"
+        "end-points.js": "end-points.estree.json"
       }
     }
   }
