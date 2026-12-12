@@ -9,7 +9,7 @@ import insertContent from "../../src/index.js";
 
 test("V3 creates the folder tree from json-api-builder-input V1", () => {
     const tree = builderInput.content.treeJson;
-    const templatePath = path.join(builderInput.sourceOfTruthRoot, "templates");
+    const templates = builderInput?.templates;
 
     const outputRoot = path.resolve("test/v5/output");
     fs.mkdirSync(outputRoot, { recursive: true });
@@ -17,7 +17,10 @@ test("V3 creates the folder tree from json-api-builder-input V1", () => {
     try {
         createFolders({ tree, outputRoot });
         createFiles({ tree, outputRoot });
-        const result = insertContent({ tree, outputRoot, templatePath });
+        const result = insertContent({
+            tree, outputRoot,
+            templates
+        });
 
     } finally {
         // fs.rmSync(outputRoot, { recursive: true, force: true });
